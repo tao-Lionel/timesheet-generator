@@ -1,0 +1,23 @@
+{
+  "excluded_employees": [
+    "王艳"
+  ],
+  "template_file": "示例工时表.xlsx",
+  "default_output": "工时表.xlsx",
+  "default_report": "timesheet-report.json",
+  "supported_image_extensions": [
+    ".jpg",
+    ".jpeg",
+    ".png",
+    ".bmp",
+    ".webp"
+  ],
+  "max_work_hours_per_day": 24,
+  "employee_name_length": {
+    "min": 2,
+    "max": 12
+  },
+  "ocr_languages": "chi_sim+eng",
+  "scan_recursively": false,
+  "tesseract_cmd": ""
+}

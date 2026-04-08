@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 输出文件（保留模板和测试输入）
+*.xlsx
+!示例工时表.xlsx
+!scripts/测试工时表.xlsx
+
+# 报告文件
+*-report.json
+out-*.json
